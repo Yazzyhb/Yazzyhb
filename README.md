@@ -109,11 +109,10 @@ Université d'Alger 1 Benyoucef Benkhedda · 2024
 
 ## GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yazzyhb&show_icons=true&theme=github_dark&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yazzyhb&layout=compact&theme=github_dark&hide_border=true" height="150" />
-</p>
-
+<div align="center">
+  <img height="150" src="https://github-stats-extended.vercel.app/api?username=Yazzyhb&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+  <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yazzyhb&layout=compact&hide_border=true&theme=transparent&langs_count=6" />
+</div>
 ---
 
 ## Let's Connect
