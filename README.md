@@ -107,6 +107,26 @@ Université d'Alger 1 Benyoucef Benkhedda · 2024
 
 ---
 
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yazzyhb&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yazzyhb&layout=compact&hide_border=true&theme=transparent&langs_count=8" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Yazzyhb&hide_border=true&theme=transparent" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yazzyhb&theme=github-compact&hide_border=true&area=true" />
+
+</div>
+
+---
+
 ## Let's Connect
 
 Interested in discussing AI, data engineering, machine learning, software development, or potential collaborations?
