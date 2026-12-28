@@ -1,64 +1,118 @@
 # Yasmine Hadjbrahim
 
-### AI & Data Engineer · grounded in software engineering
+**AI & Data Engineer · Machine Learning · Data Engineering · Software Development**
 
-I build systems that turn messy inputs, from scanned letters to telecom network data, into information people can use.<br>
-MSc in Intelligent Computer Systems Engineering · Algiers, Algeria
+Algiers, Algeria · MSc in Intelligent Computer Systems Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F4C5C?style=flat-square)](https://www.linkedin.com/in/yasmine-hadjbrahim/)
-[![Email](https://img.shields.io/badge/Email-0F4C5C?style=flat-square&logo=gmail&logoColor=white)](mailto:hadjbrahimyasmine@gmail.com)
+I work at the intersection of **artificial intelligence, data, and software engineering**. My experience includes building document intelligence solutions, developing machine learning workflows, engineering data pipelines, and designing full-stack applications.
 
-**Open to** AI, data and software engineering roles, including data science, analytics and BI. Algeria, international or remote.
+I enjoy working on problems where data, algorithms, and engineering come together to create practical solutions.
+
+[LinkedIn](https://www.linkedin.com/in/yasmine-hadjbrahim/) · [GitHub](https://github.com/Yazzyhb) · [Email](mailto:hadjbrahimyasmine@gmail.com)
 
 ---
 
-## Experience
+## What I work on
 
-### Intelligent Document Processing · Algérie Poste
-`AI Engineering Intern` · Jan–Jun 2026
+**Artificial Intelligence & Machine Learning**
 
-Document understanding for French administrative correspondence, under a real constraint: **local inference on CPU only**, with no GPU or cloud.
+Applied machine learning, NLP, OCR, intelligent document processing, computer vision, and predictive modeling.
 
-- Worked with 587 letters across OCR, NLP and document analysis, using local Mistral, CamemBERT, BERTopic and YOLO.
-- Evaluated OCR at **0.227 CER** and **0.258 WER**, with about **4.8 s** average CPU processing time.
+**Data Engineering & Analytics**
 
-### Churn Prediction & Data Quality · Djezzy
-`Data Science, DSIP × Huawei × MajestEYE` · Aug–Oct 2025
+Data integration, ETL workflows, data quality, distributed data processing, data warehousing, and business intelligence.
 
-- Processed 17 datasets (about 3.93M cells) for a customer churn use case with Apache Spark, Spark SQL and Scala.
-- Worked with 178 data quality rules, measuring **97.36% compliance**.
+**Software Engineering**
 
-### Telecom Business Intelligence · Djezzy
-`Bachelor's final-year project` · 2024
+Backend development, REST APIs, database architecture, full-stack applications, and scalable system design.
 
-- Took ZTE OMC/TEO network data from source to dashboard: **Apache NiFi** ETL, a **PostgreSQL** star schema and **Tableau** reporting.
+---
 
-## Building now
+## Selected Projects
 
-**CEIL Campus** is a management platform for a university language center, covering academic and administrative workflows.<br>
-Laravel REST API · Next.js and TypeScript · PostgreSQL · Sanctum authentication · role-based access · Docker
+A selection of projects reflecting my interests and engineering experience.
 
-## Public work
+| Project | Description | Technologies |
+|---|---|---|
+| [Intelligent Document Processing](https://github.com/Yazzyhb/idp-idp) | Document processing and information extraction for French administrative correspondence. | Python, NLP, OCR |
+| [Credit Card Fraud Detection](https://github.com/Yazzyhb/Credit-Card-Fraud-Detection) | Machine learning approach to detecting fraudulent transactions in a highly imbalanced dataset. | Python, Scikit-learn, Jupyter |
+| [Customer Retention](https://github.com/Yazzyhb/customer-retention-final-product-preview) | Customer retention and churn-related analytics project. | Data Science, Analytics |
+| [Real-Time Object Detection](https://github.com/Yazzyhb/Real-time-car-and-people-detection-) | Real-time vehicle and pedestrian detection using an enhanced YOLOv8 approach. | Python, YOLOv8, Computer Vision |
+| [Coins Counter](https://github.com/Yazzyhb/coins_counter) | Image-processing application for detecting and counting coins, with core image-processing functions implemented from scratch. | Python, Computer Vision |
+| [Procurement Analytics](https://github.com/Yazzyhb/Procurement-in-a-Real-Estate-and-Construction-Company) | Data analysis of procurement activities in real estate and construction. | Python, Jupyter |
 
-| Project | What it explores |
-|:--|:--|
-| [**Credit card fraud detection**](https://github.com/Yazzyhb/Credit-Card-Fraud-Detection) | Heavily imbalanced classification (0.17% fraud): resampling, model comparison and decision thresholds |
-| [**Coin counter**](https://github.com/Yazzyhb/coins_counter) | Segmentation and counting, with core image processing written from scratch in Python |
-| [**Car and people detection**](https://github.com/Yazzyhb/Real-time-car-and-people-detection-) | Real-time computer vision comparing YOLOv8 with HOG |
+### Other Engineering Work
 
-## Toolkit
+- **CEIL Campus:** A university language-center management platform involving backend architecture, APIs, authentication, databases, and frontend integration. *(Private repository)*
+- **Star Schema Creator:** A tool exploring data warehouse schema creation. *(Private repository)*
+- **AI-powered To-Do Optimizer:** An application for transforming task lists into structured action plans. *(Private repository)*
 
-| Domain | Tools |
-|:--|:--|
-| **AI & data science** | Python · scikit-learn · PyTorch · pandas · NumPy · NLP · OCR |
-| **Data engineering & BI** | SQL · Apache Spark · Scala · Apache NiFi · PostgreSQL · Tableau |
-| **Software** | TypeScript · React · Next.js · PHP · Laravel · Docker · Git |
+---
+
+## Professional Experience
+
+**AI Engineering Intern — Algérie Poste**  
+*January – June 2026*
+
+Worked on an Intelligent Document Processing solution for French administrative correspondence, exploring OCR, NLP, document understanding, and local AI inference in CPU-constrained environments.
+
+**Data Science — Djezzy × Huawei × MajestEYE**  
+*August – October 2025*
+
+Contributed to a customer churn prediction use case, working with Spark SQL and Scala, large datasets, and data quality validation.
+
+**Business Intelligence Engineering Project — Djezzy**  
+*2024*
+
+Designed a PostgreSQL star-schema data warehouse, implemented ETL workflows using Apache NiFi, and developed Tableau dashboards for telecommunications data analysis.
+
+---
+
+## Technical Toolkit
+
+| Domain | Technologies & Tools |
+|---|---|
+| Programming | Python, SQL, Scala, Java, JavaScript, TypeScript, PHP |
+| AI & ML | Scikit-learn, PyTorch, TensorFlow, Pandas, NumPy |
+| NLP & Computer Vision | OCR, CamemBERT, BERTopic, YOLO |
+| Data Engineering | Apache Spark, Spark SQL, Apache NiFi |
+| Databases | PostgreSQL, MySQL, MongoDB |
+| Business Intelligence | Tableau, Data Warehousing, ETL |
+| Backend | Laravel, FastAPI, Node.js |
+| Frontend | React, Next.js, Vue.js |
+| Development Tools | Git, Docker |
+
+---
 
 ## Education
 
-**MSc, Intelligent Computer Systems Engineering** · Université d'Alger 1 · 2026<br>
-Ranked **4th of 109** · Final project **18/20**
+**Master's Degree — Intelligent Computer Systems Engineering**  
+Université d'Alger 1 Benyoucef Benkhedda · 2026
 
-**BSc, Intelligent Systems and Software Engineering** · 2021–2024
+- Ranked 4th out of 109 students.
+- Final-year project graded 18/20 — Excellent.
 
-Also: DAAD academic program at Jade University, Germany (Dec 2025) · 2nd place, Constago Smart Cities Hackathon
+**Bachelor's Degree — Intelligent Systems and Software Engineering**  
+Université d'Alger 1 Benyoucef Benkhedda · 2024
+
+**International Academic Experience:** DAAD program, Jade University of Applied Sciences, Germany · December 2025.
+
+---
+
+## Beyond the Code
+
+- 🏆 Second place — Constago Smart Cities Hackathon.
+- 🌍 Interested in international collaboration and technology-driven projects.
+- 📚 Continuously exploring AI, data systems, and software architecture.
+
+---
+
+## Let's Connect
+
+Interested in discussing AI, data engineering, machine learning, software development, or potential collaborations?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yasmine-hadjbrahim/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hadjbrahimyasmine@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/Yazzyhb)
+
+*Building intelligent solutions, engineering reliable data systems, and turning ideas into working software.*
